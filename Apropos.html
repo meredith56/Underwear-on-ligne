@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+   <link rel="stylesheet"  href="Style3.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> A propos  </title>
+</head>
+<body> 
+    <header>
+        <img src="image/undewear.png" width="150px" height="150px" alt="logo du site">
+        <h1> Bienvenue sur SousElle </h1>
+    </header>
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fa fa-bars"></i>
+    </div>
+    <nav>
+            <ul id="nav-list">
+                <li class="menu-acc"><a href="Accueil.html"> Accueil </a></li>
+                <li class="menu-pro"><a href="Apropos.html"> A propos </a></li>
+                <li class="menu-cont"><a href="Contact.html"> Contact </a></li>
+                <li class="menu-site"><a href="Site web.html"> Article </a></li>
+            </ul>
+    </nav>
+    <Section id="apropos" class="about">
+         <h2>À propos de SousElle</h2>
+              <p>
+            Bienvenue chez <strong>SousElle</strong>, votre boutique en ligne dédiée à la lingerie féminine élégante, confortable et accessible à toutes. <br><br>
+            Notre mission est de valoriser chaque femme en lui proposant des pièces raffinées, adaptées à toutes les morphologies et à tous les styles. Nous sélectionnons avec soin des ensembles, bodys, nuisettes et culottes pour sublimer votre féminité au quotidien.<br><br>
+            Chez SousElle, nous croyons que la lingerie est bien plus qu’un simple vêtement : c’est une source de confiance et de bien-être. Nous mettons un point d’honneur à offrir un service client à l’écoute, des conseils personnalisés et une livraison rapide partout au Cameroun.<br><br>
+            Merci de votre confiance et bonne visite sur notre site !
+        </p>
+             <footer>
+              <p>&copy;2025 SousElle - Tout droits réservés </p>
+    <div class="socails">
+              <a href="#facebook"></a> | <a href="#instagram"></a>  
+    </div>
+</footer>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navList = document.getElementById('nav-list');
+    menuToggle.addEventListener('click', () => {
+        navList.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

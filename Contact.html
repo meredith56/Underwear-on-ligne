@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet"  href="Style3.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contact </title>
+</head>
+<body> <header>
+        <img src="image/undewear.png" width="150px" height="150px" alt="logo du site">
+        <h1> Bienvenu sur  SousElle </h1>
+        <h3>
+            <i class="fa-solid fa-phone"></i> x
+             commandez ou contactez-nous sur WhatsApp: <a href="https://wa.me/237640101218" target="_blank">640101218</a>
+        </h3>
+    </header>
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fa fa-bars"></i>
+    </div> 
+    <nav>
+            <ul id="nav-list">
+                <li class="menu-acc"><a href="Accueil.html"> Accueil </a></li>
+                <li class="menu-pro"><a href="Apropos.html"> A propos </a></li>
+                <li class="menu-cont"><a href="Contact.html"> Contact </a></li>
+                <li class="menu-site"><a href="Site web.html"> Article </a></li>
+            </ul>
+    </nav>
+<section id="Contact" >
+           <h2>Formulaire de commande/contact </h2>
+           <p>Pour commander un article ou demander une information, remplissez ce formulaire :</p>
+<form>
+    <input type="text" placeholder="votre nom" required>
+    <input type="email" placeholder="votre email" required>
+    <input type="tel" name="telephone" placeholder="Votre numéro WhatsApp" required>
+    <input type="text" name="produit" placeholder="Nom du produit" required>
+    <input type="number" name="quantite" placeholder="Quantité" min="1" value="1" required>
+    <textarea placeholder="adresse de livraison"></textarea>
+    <button type="submit"> envoyer la commande </button>
+</form>
+<div class="contact-info">
+     <h3>Autres moyens de contact :</h3>
+            <p>
+                <i class="fa-solid fa-envelope"></i> Email : <a href="mailto:souselle@example.com">nouebissimeredith82@gmail.com</a><br>
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp : <a href="https://wa.me/237640101218" target="_blank">640101218</a>
+            </p>
+</div>
+ <footer>
+              <p>&copy;2025 SousElle - Tout droits réservés </p>
+    <div class="socails">
+              <a href="#facebook"></a> | <a href="#instagram"></a>  
+    </div>
+</footer>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navList = document.getElementById('nav-list');
+    menuToggle.addEventListener('click', () => {
+        navList.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

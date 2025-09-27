@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet"  href="Style3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Accueil </title>
+</head>
+<body>
+     <header>
+        <img src="image/undewear.png" alt="logo du site" > 
+        <h1> Bienvenue sur SousElle  </h1>
+        </header>
+        <div class="menu-toggle" id="menu-toggle">
+        <i class="fa fa-bars"></i>
+        <nav>
+            <ul id="nav-list">
+                <li class="menu-acc"><a href="Accueil.html"> Accueil </a></li>
+                <li class="menu-pro"><a href="Apropos.html"> A propos </a></li>
+                <li class="menu-cont"><a href="Contact.html"> Contact </a></li>
+                <li class="menu-site"><a href="Site web.html"> Article </a></li>
+            </ul>
+            </nav>
+        </div>
+    <section id="accueil" >
+        <h2>Lingerie élégante & confortable</h2>
+        <p>
+            Découvrez notre collection de lingerie féminine raffinée, pensée pour sublimer toutes les silhouettes.<br>
+            Qualité, confort et élégance à prix accessibles.<br>
+            Livraison rapide partout au Cameroun.
+        </p>
+        <a href="Site web.html" class="btn-commander">Voir les articles</a>
+</section>
+<footer>
+              <p>&copy;2025 SousElle - Tout droits réservés </p>
+    <div class="socails">
+              <a href="#facebook"></a> | <a href="#instagram"></a>  
+    </div>
+</footer>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navList = document.getElementById('nav-list');
+    menuToggle.addEventListener('click', () => {
+        navList.classList.toggle('active');
+    });
+</script>
+</body>
+</html>
